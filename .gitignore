@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+# ChromaDB local vector database
+chroma_db/
+
+# Environment and local data
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
